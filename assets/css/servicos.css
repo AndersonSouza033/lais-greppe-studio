@@ -1,0 +1,175 @@
+.especialidades{
+    background:#f8f8f8;
+    color:#222;
+}
+
+.especialidades .container{
+    text-align:center;
+}
+
+.especialidades h2{
+    font-size:52px;
+    margin:20px auto;
+    max-width:700px;
+}
+
+.section-description{
+    max-width:700px;
+    margin:0 auto 70px;
+    color:#666;
+    line-height:1.8;
+}
+
+.cards-servicos{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.card-servico{
+    position: relative;
+    overflow: hidden;
+    background:white;
+    padding:45px 30px;
+    border-radius:20px;
+    transition:.5s;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.card-servico::before{
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180%;
+    background: linear-gradient(
+        var(--gold),
+        transparent,
+        var(--gold),
+        transparent,
+        var(--gold)
+    );
+    top: -40%;
+    left: 60%;
+    transform: translateX(-10%);
+    animation: rotateBorder 6s linear infinite;
+}
+
+.card-servico::after{
+    content:"";
+    position:absolute;
+    inset:6px;
+    background:white;
+    border-radius:18px;
+}
+
+.card-servico>*{
+    position:relative;
+    z-index:2;
+}
+
+@keyframes rotateBorder{
+    from{ transform:translateX(-50%) rotate(0deg); }
+    to{ transform:translateX(-50%) rotate(360deg); }
+}
+
+.card-servico:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 50px rgba(0,0,0,.12);
+}
+
+.card-servico i{
+    font-size:42px;
+    color:var(--gold);
+    margin-bottom:25px;
+}
+
+.card-servico h3{
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.card-servico p{
+    color:#666;
+    line-height:1.8;
+    
+}
+
+.preco-servico{ 
+    margin-top:30px;
+    padding-top:25px;
+    border-top:1px solid rgba(0,0,0,.08);
+}
+
+.apartir{
+    display:block;
+    color:#777;
+    font-size:14px;
+}
+
+.preco-servico h4{
+    font-size:34px;
+    color:var(--gold);
+    margin:8px 0;
+    font-weight:600;
+}
+
+.pix{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin-top:15px;
+    color:#1DB954;
+    font-weight:600;
+    font-size:18px;
+    line-height:1;
+}
+
+.pix i{
+    font-size:22px;
+    color:var(--gold);
+    transform: translateY(12px);
+}
+
+.btn-card{
+    position:relative;
+    display:block;
+    overflow:hidden;
+    z-index:1;
+    margin-top:30px;
+    text-align:center;
+    background:#000;
+    color:#fff;
+    padding:15px;
+    border-radius:50px;
+    transition:color .4s;
+}
+
+.btn-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:100%;
+    background:var(--gold);
+    transition:width .45s cubic-bezier(.65,0,.35,1);
+    z-index:-1;
+}
+
+.btn-card:hover::before{
+    width:100%;
+}
+
+.btn-card:hover{
+    color:#000;
+}
+
+@media(max-width:1050px){
+.cards-servicos{ grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:650px){
+.cards-servicos{ grid-template-columns:1fr; }
+.especialidades h2{ font-size:40px; }
+}

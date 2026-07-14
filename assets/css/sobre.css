@@ -1,0 +1,75 @@
+.sobre{
+    background:#fff;
+    color:#222;
+}
+
+.sobre-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+}
+
+.sobre-img img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+}
+
+.section-subtitle{
+    color:var(--gold);
+    letter-spacing:3px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.sobre h2{
+    font-size:52px;
+    color:#111;
+    margin:20px 0;
+}
+
+.sobre p{
+    color:#555;
+    line-height:1.9;
+    margin-bottom:35px;
+}
+
+.beneficios{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+    margin-bottom:40px;
+}
+
+.beneficios div{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-weight:500;
+}
+
+.beneficios i{
+    color:var(--gold);
+}
+
+.sobre .btn-primary{
+    display:inline-block;
+    background:#111;
+    color:#fff;
+    border:1px solid transparent;
+}
+
+.sobre .btn-primary::before{
+    background:var(--gold);
+}
+
+.sobre .btn-primary:hover{
+    color:#000;
+}
+
+@media(max-width:900px){
+.sobre-container{ grid-template-columns:1fr; }
+.sobre{ text-align:center; }
+.beneficios{ grid-template-columns:1fr; }   
+}
